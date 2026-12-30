@@ -1,0 +1,22 @@
+Tiên Nghịch 2D
+Copyright 2026 An Nguyen
+
+Two kinds of terms apply to this repository and to the game that is built from it.
+
+1. The source code is under the Apache License, Version 2.0. The text is in LICENSE. That is every file here, except for
+   part 2 and the work of others.
+
+2. All rights are reserved for the models, the pictures, the sounds and the texts of the game:
+   - the art and sound in assets/, playables/, game/ and studio/, such as sprites, tiles, icons, rigs, animation and music;
+   - the same art and sound when the scripts of this repository make them anew;
+   - the texts for players (names, descriptions, dialogue), in game/content/ and wherever else they stand in the source
+     code.
+   You may play the game where its owner publishes it. Without written permission you may not copy, change, publish or
+   sell these parts. Whoever uses the code puts something else in their place.
+
+Parts made by others are covered by neither and keep their own licences. The fonts in game/public/fonts/ and
+studio/ui/fonts/ are under the SIL Open Font License 1.1, whose text lies beside them. docs/SKILLS_INSTALLED.md and
+playables/courtyard/README.md name the outside tools that were used.
+
+This is an unofficial fan project after the novel Tiên Nghịch (Renegade Immortal) by Er Gen. The names, characters and
+story of the novel belong to their owners, and nothing here grants rights to them.
